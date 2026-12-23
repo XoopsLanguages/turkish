@@ -57,3 +57,9 @@ define('_OXYGEN_HELP_DESC_3', 'XOOPS kullanımıyla ilgili daha fazla yardıma v
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Composer Paketleri');
 
+
+// ---- scaffolded for [turkish] from english/htdocs/modules/system/themes/default/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'Düzenleyiciler');
+define('_OXYGEN_DARK_MODE', 'Koyu mod');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'Kurulu hiçbir sürümü kapsayan yayımlanmış bir güvenlik uyarısı yok (Packagist ile denetlendi).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Uyarı denetimi kullanılamıyor.');

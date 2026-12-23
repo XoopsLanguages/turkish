@@ -148,3 +148,6 @@ define('_AM_SYSTEM_USERS_USERSFOUND', '%s kullanıcı bulundu');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'Böyle bir kullanıcı yok');
+
+// ---- scaffolded for [turkish] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'E-posta adresi geçerli değil');

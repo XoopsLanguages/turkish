@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Tabloları kontrol et');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Tabloları analiz et');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'kayıt(lar)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Tabloları iyileştir');
+
+// ---- scaffolded for [turkish] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Döküm dizini oluşturulamadı veya korunamadı, bu nedenle döküm yazılmadı.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Döküm yazıldı, ancak izinleri yalnızca sahibine (0600) kısıtlanamadı. Dosyayı sunucuda bırakmadan önce kontrol edin.');

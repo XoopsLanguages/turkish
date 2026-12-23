@@ -79,7 +79,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'Özel Mesaj');
 define('_MI_SYSTEM_MENUS_ACTIVE', 'Menü Sistemini Etkinleştir');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Sitede gezinme için yerleşik menü yönetim sistemini etkinleştirin');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Dil yönetimini etkinleştir');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Yerel ayar kaydını, dil paketlerini, durum denetimlerini ve site çeviri geçersiz kılmalarını yönetin.');
 define('_MI_SYSTEM_BNAME14', 'Dil Değiştirici');

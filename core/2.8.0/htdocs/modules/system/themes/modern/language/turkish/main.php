@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Bağlantılar');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Öğeler');
+
+// ---- scaffolded for [turkish] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Kurulu hiçbir sürümü kapsayan yayımlanmış bir güvenlik uyarısı yok (Packagist ile denetlendi).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Uyarı denetimi kullanılamıyor.');

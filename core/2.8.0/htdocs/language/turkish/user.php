@@ -123,3 +123,21 @@ define('_US_DESCRIPTIONMAX', 'Maksimum uzunluk: %s');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Oturumu kapatmak istediğinizden emin misiniz?');
+
+// ---- scaffolded for [turkish] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'Şifre, kullanılamayan bir karakter içeriyor.');
+define('_US_PWDTOOLONG', 'Şifre izin verilen en fazla uzunluğu aşıyor.');
+define('_US_FORGETDEVICES', 'Hatırlanan cihazları unut');
+define('_US_FORGETDEVICES_CONFIRM', 'Bu hesabı hatırlayan tüm cihazların otomatik oturum açması durdurulsun mu? Her biri bir sonraki sefer şifrenizi soracak. Diğer cihazlarda halihazırda açık olan oturumlar sona erene kadar açık kalır; onları da sonlandırmak için şifrenizi değiştirin.');
+define('_US_FORGETDEVICES_DONE', 'Hatırlanan cihazlarınız unutuldu. Her biri bir sonraki sefer şifrenizi soracak.');
+define('_US_FORGETDEVICES_FAILED', 'Hatırlanan cihazlarınız unutulamadı. Lütfen daha sonra tekrar deneyin.');
+define('_US_REMEMBER_NOT_CLEARED', 'Bu cihazdaki hatırlanan oturum açma, sunucuda temizlenemedi. Sahibi, hesap ayarlarındaki «Hatırlanan cihazları unut» seçeneğiyle bunu durdurabilir.');
+define('_US_LOGOUT_UNCONFIRMED', 'Bu cihazın oturumu kapatıldı, ancak site hatırlanan oturum açmanın iptal edildiğini doğrulayamadı. Çerezin kopyalandığını düşünüyorsanız «Hatırlanan cihazları unut» seçeneğini kullanın veya şifrenizi değiştirin.');
+define('_US_REMEMBER_NOT_SAVED', 'Oturum açtınız, ancak bu cihaz hatırlanamadı. Bir sonraki sefer şifreniz istenecek.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Web Yöneticileri');
+define('_US_GROUP_USERS', 'Kayıtlı Kullanıcılar');
+define('_US_GROUP_ANONYMOUS', 'Anonim Kullanıcılar');
+define('_US_LANGUAGE', 'Dil');
+define('_US_LANGUAGE_DESC', 'Hesabınız için kullanılacak dili seçin.');

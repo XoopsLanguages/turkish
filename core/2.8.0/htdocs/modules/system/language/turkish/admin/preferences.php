@@ -311,3 +311,33 @@ define('_MD_AM_TWOFACTORMODE', 'İki faktörlü kimlik doğrulama');
 define('_MD_AM_TWOFACTORMODEDSC', 'Kapalı, her üyenin kaydını korurken tüm ikinci faktör doğrulamalarını duraklatır. İsteğe bağlı, üyelerin bir kimlik doğrulama uygulaması veya e-posta kodları kaydetmesine izin verir ve zaten kayıtlı olan üyeleri doğrulamaya yönlendirir.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'Kapalı (duraklatıldı)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'İsteğe bağlı');
+
+// ---- scaffolded for [turkish] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'Düzenleyiciler');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'SCEditor araç çubuğu düğmeleri');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'SCEditor araç çubuğunda gösterilen düğmeler. Standart sıralarını ve gruplamalarını korurlar; gizlemek için bir düğmenin işaretini kaldırın. mp3 düğmesi yalnızca textsanitizer config.php (xoops_data/configs/textsanitizer/) içinde mp3 uzantısı açıkken görünür.');
+define('_MD_AM_SCEDITOR_PLUGINS', 'SCEditor eklentileri');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'Yüklenecek isteğe bağlı SCEditor eklentileri: autosave (gönderilmemiş metni geri yükler), autoyoutube (yapıştırılan YouTube bağlantılarını videoya dönüştürür), plaintext (düz metin olarak yapıştırma), undo (geri alma/yineleme geçmişi).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'SCEditor\'da ifade simgeleri etkinleştirilsin mi?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'İfade simgesi düğmesini gösterir ve yazarken gülen yüz kodlarını görsellere dönüştürür. Gülen yüzler Sistem > Gülen Yüzler bölümünden gelir.');
+define('_MD_AM_SCEDITOR_RESIZE', 'SCEditor\'ın yeniden boyutlandırılmasına izin verilsin mi?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'Kullanıcıların alt kenarı sürükleyerek düzenleyiciyi yeniden boyutlandırmasını sağlar.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'SCEditor içerikle birlikte büyüsün mü?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'Metin uzadıkça düzenleyiciyi otomatik olarak yükseltir.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'SCEditor\'da yazım denetimi etkinleştirilsin mi?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'Yazarken tarayıcının yazım denetleyicisini kullanır.');
+define('_MD_AM_SCEDITOR_WIDTH', 'SCEditor genişliği');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'Varsayılan genişlik, örneğin 100% veya 600px. Kendi genişliğini belirleyen bir modül bunu korur.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'SCEditor yüksekliği');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'Varsayılan yükseklik, örneğin 400px. Kendi yüksekliğini belirleyen bir modül bunu korur.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'SCEditor görsel bırakma kategorisi');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'Düzenleyiciye bırakılan veya yapıştırılan görsellerin alınacağı görsel kategorisinin kimliği (bkz. Sistem > Görseller). 0 bunu kapatır. Yalnızca bu kategoriye yükleme izni olan oturum açmış kullanıcılar görsel bırakabilir.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— Site varsayılanı —');

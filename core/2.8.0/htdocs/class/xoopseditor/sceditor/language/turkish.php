@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Genişlik:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Yükseklik:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Wiki bağlantısı');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Wiki sayfası:');
+
+// ---- scaffolded for [turkish] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'MP3 ses');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'MP3 URL\'si (https://.../file.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'Görsel yüklenemedi:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'Görsel, bu görsel kategorisinin izin verdiğinden büyük.');

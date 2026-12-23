@@ -33,7 +33,7 @@ define('_BANNERS_FINISHED', 'Süresi Dolmuş Bannerlar');
 define('_BANNERS_STARTED', 'Başlangıç Tarihi');
 define('_BANNERS_ENDED', 'Bitiş Tarihi');
 define('_BANNERS_MAIL_SUBJECT', '%s sitesindeki Banner İstatistikleriniz');
-define('_BANNERS_MAIL_MESSAGE', '%s sitesindeki seçili Banner için mevcut Banner İstatistikleri %s :\n\n\nMüşteri Adı: %s\nBanner ID: %s\nBanner Resmi: %s\nBanner URL: %s\n\nSatın Alınan Gösterimler: %s\nYapılan Gösterimler: %s\nKalan Gösterimler: %s\nAlınan Tıklamalar: %s\nTıklama Yüzdesi: %f \n\n\nOluşturma Tarihi: %s');
+define('_BANNERS_MAIL_MESSAGE', '%s sitesindeki seçili Banner için mevcut Banner İstatistikleri :\n\n\nMüşteri Adı: %s\nBanner ID: %s\nBanner Resmi: %s\nBanner URL: %s\n\nSatın Alınan Gösterimler: %s\nYapılan Gösterimler: %s\nKalan Gösterimler: %s\nAlınan Tıklamalar: %s\nTıklama Yüzdesi: %f \n\n\nOluşturma Tarihi: %s');
 define('_BANNERS_MAIL_NOT_OK', 'E-postanız gönderilirken bir hata oluştu. Lütfen web yöneticisiyle iletişime geçin.');
 define('_BANNERS_MAIL_OK', 'Seçili banner için mevcut banner istatistikleri hesap e-posta adresinize gönderildi.');
 define('_BANNERS_MAIL_ERROR', 'Müşteri %s ile ilişkili e-posta yok.<br>Lütfen Yöneticiyle iletişime geçin');
@@ -47,3 +47,8 @@ define('_BANNERS_NO_FLASH', '>Üzgünüz, Flash (.swf) dosyaları artık destekl
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'Reklam panelinden çıkış yapıldı');
+
+// ---- scaffolded for [turkish] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Banner müşteri alanından çıkış yapılsın mı?');
+define('_BANNERS_LOGGED_OUT', 'Banner müşteri alanından çıkış yaptınız.');
+define('_BANNERS_SEND_STATS_CONFIRM', '%d numaralı bannerın istatistikleri hesabınızın e-posta adresine gönderilsin mi?');

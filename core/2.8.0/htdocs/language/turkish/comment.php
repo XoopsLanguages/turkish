@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Yorumları devre dışı bırak');
 define('_CM_USER', 'Ad');
 define('_CM_EMAIL', 'E-posta');
 define('_CM_URL', 'Web sitesi');
+
+// ---- scaffolded for [turkish] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Yorum kaydedilemedi.');

@@ -37,3 +37,6 @@ define('_CONTINUE', 'Devam Et');
 define('XOOPS_ERROR_ENCOUNTERED', 'Hata');
 define('XOOPS_ERROR_SEE_BELOW', 'Mesajlar için aşağıya bakın.');
 define('_FILE_ACCESS_ERROR', '%s dosyasına erişilemedi');
+
+// ---- scaffolded for [turkish] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Gezinmeyi aç/kapat');

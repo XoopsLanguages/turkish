@@ -11,7 +11,7 @@ define('_AM_TH_ACENTE', 'AGENT');
 define('_AM_TH_TYPE', 'Tür');
 define('_AM_TH_DESCRIPTION', 'Açıklama');
 define('_AM_TH_BADIPS','Kötü IP\'ler<br><br><span style="font-weight:normal;">Her birine IP bir satır yazın<br>boş, tüm IP\'lere izin verildiği anlamına gelir</span>');
-define('_AM_TH_GROUP1IPS','Grup için İzin Verilen IP\'ler=1<br><br><span style="font-weight:normal;">Her bir IP satırına bir satır yazın.<br>192.168. 192.168.*<br>boş, tüm IP\'lere izin verildiği anlamına gelir</span>');
+define('_AM_TH_GROUP1IPS','Group=1 için İzin Verilen IP\'ler<br><br><span style="font-weight:normal;">Her satıra bir adres veya ön ek girin. Ön ekler nokta veya iki nokta ile biter (192.168. veya 2001:db8:).<br>Geçerli IP\'nizi ekleyin veya tüm IP\'lere izin vermek için boş bırakın.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Kompakt günlük');
 define('_AM_BUTTON_COMPACTLOG', 'Sıkıştır!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Yinelenen (IP,Tür) kayıtlar kaldırılacak');
@@ -70,3 +70,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'Son Saat');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [turkish] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Hiçbir liste kaydedilmedi. Geçerli IP\'nizi içeren geçerli Grup 1 adresleri veya ön ekleri girin ya da tüm IP\'lere izin vermek için alanı boş bırakın.');

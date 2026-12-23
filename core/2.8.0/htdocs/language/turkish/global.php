@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [turkish] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Şifreyi göster');
+define('_HIDE_PASSWORD', 'Şifreyi gizle');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Hesap kaydedilmedi: mevcut düzeyi okunamadı. Lütfen tekrar deneyin.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Hesap etkinleştirilmedi: hatırlanan cihazları unutturulamadı. Lütfen tekrar deneyin.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Hesap kaydedilmedi: düzeyi bu sırada başka biri tarafından değiştirildi. Hesabı yeniden yükleyip tekrar deneyin.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Hesap kaydedilemedi.');

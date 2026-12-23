@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "'Bekleme İçeriğini' engelle 
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Blok Yüksekliği (satır)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Dil');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Dil gösterimi');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Bayrak ızgarası');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Bayraklar ve yerel adlar');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Yalnızca yerel adlar');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Açılır liste');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Sütunlar (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Piksel cinsinden bayrak genişliği (16–48)');
