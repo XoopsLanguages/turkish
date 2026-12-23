@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'Bayrak (isteğe bağlı)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Otomatik bayrak (dile göre)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Otomatik olarak bir bayrak atanır. Geçersiz kılmak için resimlerden/bayraklardan yerel bir PNG seçin veya otomatik seçimi geri yüklemek için dosya adını temizleyin.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Bir bayrak otomatik olarak atanır. images/flags içinden başka birini seçin veya geri dönmek için otomatik bayrağı seçin.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Sonuçları indir');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'İndirildi ve kuruldu');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'Tarayıcıya ZIP gönderildi (yüklü değil)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', '%d kaynak dosyaları güncellendi. 
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Kod önizlemesi');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Dil adına veya koduna göre filtreleyin');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Seçilenler (gizli satırlar dahil):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Yeni ziyaretçilere, burada etkinse tarayıcılarının dilini göster');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'Aksi takdirde yeni ziyaretçiler varsayılan dili görür. Dil bloğu ve kullanıcı profilindeki dil her zaman önceliklidir.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'Çeviri önbelleğini temizle');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Manuel düzenlemelerden sonra çevirileri yenileyin. Ayrıca oluşturulan tüm Smarty çıktı önbelleğini temizler.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'Çeviri ve oluşturulan Smarty çıktı önbellekleri temizlendi.');
